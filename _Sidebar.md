@@ -1,2 +1,2 @@
 
-[websocket API](https://github.com/smtp-http/NokiaPrj/wiki/websocket)
+[Websocket API](https://github.com/smtp-http/NokiaPrj/wiki/websocket)
