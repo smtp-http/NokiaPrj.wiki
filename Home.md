@@ -1,3 +1,6 @@
 Welcome to the NokiaPrj wiki!
 
-[websocket API](https://github.com/smtp-http/NokiaPrj/wiki/websocket)
+
+[Http API](https://github.com/smtp-http/NokiaPrj/wiki/http)
+
+[Websocket API](https://github.com/smtp-http/NokiaPrj/wiki/websocket)
